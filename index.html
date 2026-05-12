@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Static Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!--u ==> underline-->
+    <h1><u>Welcome to My Static Website</u></h1>
+    <p>Hello everyone!</p>
+    <p>My name is <b>Yakouza</b> and I'm <i>30</i> years old</p>
+    <hr>
+    <!-- reference link-->
+    <img width="200px" src="./enagic.jpg">
+    <p>My link <a href="https://www.bing.com/images/search?q=enagic&form=HDRSC3&first=1">photo</a></p>
+    <!-- style: for connect to css-->
+    <!-- color: សម្រាប់ប្ដូរពណ៌អក្សរ-->
+    <h3 style="color: red;"><i class="fa-solid fa-user"></i> <u>About Me</u> </h3>
+    <p>
+        <b>Name:</b> Yakouza <br>
+        <b>Age:</b> 30 years old <br>
+        <b>Address:</b> Phom Penh <br>
+        <b>Number:</b> 012 696 167
+    </p>
+    <hr>
+    <!-- List -->
+    <!-- order list -->
+    <h3 style="color: red;"><i class="fa-solid fa-file"></i> <u>Experiend</u></h3>
+    <ol>
+        <!-- list -->
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JS</li>
+        <li>Bootstrap</li>
+
+    </ol>
+    <!-- unorder list -->
+    <h3 style="color: red;"><i class="fa-solid fa-file"></i><u>What can I do</u></h3>
+    <ul>
+        <li>React JS</li>
+        <li>Vue</li>
+        <li>Node JS</li>
+        <li>Express js</li>
+    </ul>
+    <hr>
+    <!-- My friend -->
+    <h3 style="color: red;"><i class="fa-solid fa-user-group"></i> <u>My Friend</u></h3>
+
+    <table border="1" cellspacing="0" cellpadding="7px" style="width: 330px;">
+        <!-- table row -->
+        <tr style="background-color: gray; color: white;">
+            <th>No</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Address</th>
+        </tr>
+        <tr>
+            <!-- table data -->
+            <td style="text-align: center;">1</td>
+            <td>Ye Fan</td>
+            <td style="text-align: center;">30</td>
+            <td>Kompong Cham</td>
+        </tr>
+        <tr>
+            <td style="text-align: center;">2</td>
+            <td>Lin Feng</td>
+            <td style="text-align: center;">25</td>
+            <td>Battambong</td>
+        </tr>
+        <tr>
+            <td style="text-align: center;">3</td>
+            <td>Lou Feng</td>
+            <td style="text-align: center;">32</td>
+            <td>Siem Reap</td>
+        </tr>
+        <tr>
+            <td colspan="4" style="text-align: center;">Good Friends</td>
+        </tr>
+    </table>
+
+    <!-- Register -->
+    <h3 style="color: red;"><i class="fa-solid fa-address-book"></i> <u>Register</u></h3>
+    <form>
+        <fieldset style="width: 160px;">
+            <legend>Register</legend>
+            <div>
+                <label>Name</label> <br>
+                <input type="text" placeholder="Enter your name">
+            </div>
+            <br>
+            <div>
+                <label>Email</label> <br>
+                <input type="email" placeholder="Enter your Email">
+            </div>
+            <br>
+            <div>
+                <label>Number</label> <br>
+                <!-- Ctrl + space -->
+                <input type="number" placeholder="Enter your phone">
+            </div>
+            <br>
+            <div>
+                <label>Gender</label> <br>
+                <input name="Gender" type="radio">
+                <label>Male</label> <br>
+                <input name="Gender" type="radio">
+                <label>Female</label>
+            </div>
+            <br>
+            <!-- course -->
+            <div>
+                <label>Course</label> <br>
+                <input type="checkbox">
+                <label>Photoshop</label> <br>
+                <input type="checkbox">
+                <label>Web Design</label> <br>
+                <input type="checkbox">
+                <label>Ilustrator</label>
+            </div>
+            <br>
+            <!-- address -->
+            <div>
+                <label>Address</label> <br>
+                <select>
+                    <option disabled value="">--choose--</option>
+                    <option value="Phom Penh">Phom Penh</option>
+                    <option value="Kompong Thom">Kompong Thom</option>
+                    <option value="Siem Reap">Siem Reap</option>
+                    <option value="Preah Vihear">Preah Vihear</option>
+                </select>
+
+            </div>
+            <br>
+            <!-- Other -->
+            <div>
+                <label>Other</label> <br>
+                <textarea style="height:60px;" placeholder="Enter Your Message"></textarea>
+            </div>
+            <br>
+            <!-- submit -->
+            <div>
+                <button style="button">Submit</button>
+            </div>
+        </fieldset>
+    </form>
+    <!-- footer -->
+     <p style="text-align: center;">Yakouza</p>
+</body>
+
+</html>
